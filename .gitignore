@@ -1,0 +1,31 @@
+# Compiled binary (matches `go build` default for this module)
+/webmirror
+*.exe
+*.test
+*.out
+
+# Go build / test caches
+/vendor/
+*.prof
+
+# Downloaded output
+/pages/
+
+# Local session/auth data — never commit
+cookies.json
+*.pem
+*.key
+
+# Editor & OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Atomic-write leftovers (in case of crashes)
+.tmp-*
+
+# Others
+urls.txt
+

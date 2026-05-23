@@ -1,0 +1,25 @@
+# Output and local data — never copied into the build context
+# (cookies are bind-mounted at runtime, not baked into the image)
+pages/
+cookies.json
+
+# VCS & editor metadata
+.git/
+.gitignore
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+webmirror
+*.exe
+*.test
+*.out
+*.prof
+
+# Docs and tooling — not needed inside the image
+*.md
+Makefile
+Dockerfile
+.dockerignore
